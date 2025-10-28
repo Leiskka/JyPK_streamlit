@@ -273,7 +273,7 @@ def create_match_report_pdf(df, xgb_model, expected_cols, team_name, selected_ha
         
         # Add JyPK logo from GitHub repo (main branch, next to app_upload.py)
         try:
-            logo_url = "https://raw.githubusercontent.com/Leiskka/JyPK_streamlit/main/198577_big"
+            logo_url = "https://raw.githubusercontent.com/Leiskka/JyPK_streamlit/main/198577_big.png"
             import requests
             from PIL import Image
             logo_response = requests.get(logo_url)
@@ -464,7 +464,7 @@ def create_jaksoraportti_report_pdf(uploaded_files, uploaded_dfs, xgb_model, exp
         
         # Add JyPK logo from GitHub repo (main branch, next to app_upload.py)
         try:
-            logo_url = "https://raw.githubusercontent.com/Leiskka/JyPK_streamlit/main/198577_big"
+            logo_url = "https://raw.githubusercontent.com/Leiskka/JyPK_streamlit/main/198577_big.png"
             import requests
             from PIL import Image
             logo_response = requests.get(logo_url)
@@ -734,7 +734,7 @@ if match_file_name and match_files:
         # --- Inject CSS for larger tab font and padding ---
         st.markdown("""
             <style>
-            /* Make tab labels bigger and bolder */
+            /* Make tab labels big.pngger and bolder */
             .stTabs [data-baseweb="tab"] {
                 font-size: 20.5rem !important;
                 font-weight: 1000 !important;
@@ -919,3 +919,4 @@ if match_file_name and match_files:
 
 else:
     st.info("Lataa CSV-tiedostot sivupalkista aloittaaksesi.")
+
